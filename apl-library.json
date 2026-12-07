@@ -1,0 +1,20 @@
+{
+  "name": "model_archiver",
+  "package": "model-archiver",
+  "version": "1.0.0",
+  "title": "مكتبة model_archiver — مكتبة model_archiver للغة APL للغة APL",
+  "description": "مكتبة model_archiver للغة APL. كلمات عربية للغة APL تلف حزمة model_archiver.",
+  "entry": "model_archiver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "model-archiver"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "model_archiver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-model_archiver"
+}
